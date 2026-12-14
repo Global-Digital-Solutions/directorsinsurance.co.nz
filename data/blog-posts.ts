@@ -1300,54 +1300,67 @@ Get a Quote through an adviser who can review the policy alongside the society's
 
   {
     slug: 'insolvent-trading-director-duties-nz-mainzeal',
-    title: 'Insolvent Trading and Director Duties in NZ: The Mainzeal Lessons for SME Directors',
-    metaTitle: 'Insolvent Trading Director Duties NZ | Mainzeal Lessons | DirectorsInsurance.co.nz',
-    metaDesc: 'The Mainzeal Supreme Court decision ordered $39.8M against directors. What NZ SME directors must do when their company faces financial distress — and why D&O insurance matters.',
-    date: '2025-10-15',
+    title: 'Insolvent Trading and Director Duties: The Mainzeal Lessons for SME Directors',
+    metaTitle: 'Insolvent Trading and Director Duties: Mainzeal Lessons',
+    metaDesc: 'The Supreme Court ordered the Mainzeal directors to contribute $39.8 million. What sections 135 and 136 require, and how D&O cover responded.',
+    date: '2026-12-14',
     author: 'DirectorsInsurance.co.nz Editorial',
-    authorBio: 'Our editorial team brings together over 20 years of experience in New Zealand commercial insurance, governance, and financial services regulation.',
     category: 'Case Studies',
-    readTime: '10 min read',
-    excerpt: "The Mainzeal Supreme Court decision is the most important director liability case in New Zealand's recent history. The $39.8 million judgment against the directors contains practical lessons that every SME director needs to understand — not just those in construction.",
+    readTime: '8 min read',
+    excerpt: "The Supreme Court's Mainzeal decision ordered four directors to contribute $39.8 million for breaching sections 135 and 136 of the Companies Act. What the Court found, how loss was measured, and the practical lessons for SME directors.",
     content: `## The Mainzeal Decision: Numbers That Changed the Conversation
 
-In August 2023, New Zealand's Supreme Court delivered its judgment in Mainzeal Property and Construction v Yan and Others. The outcome — NZ$39.8 million in personal liability for the former directors of Mainzeal — is the largest director liability judgment in New Zealand's history and the one that has most changed the practical conversation about D&O risk for company directors.
+On 25 August 2023 the Supreme Court delivered its judgment in Yan v Mainzeal Property and Construction Ltd (in liq), [2023] NZSC 113 ([press summary](https://www.courtsofnz.govt.nz/assets/cases/2023/MR-2023-NZSC-113.pdf)). It unanimously dismissed the directors' appeal and ordered them to contribute $39.8 million, with interest, to Mainzeal's assets. Mr Richard Yan was liable for the full amount. The liability of each of the other three directors, Dame Jenny Shipley, Mr Clive Tilby and Mr Peter Gomm, was limited to $6.6 million plus interest.
 
-The Mainzeal judgment is not simply a story about a failed construction company. It is the clearest statement yet from New Zealand's highest court about what director duties require when a company faces financial difficulty — and the consequences when those duties are not met.
+The Court's own press summary describes the issues as "of fundamental importance to the business community". The judgment is the clearest recent statement from the Supreme Court about what directors' duties require when a company is in financial difficulty, and what happens when those duties are not met.
 
 ## What Mainzeal Was, and What Went Wrong
 
-Mainzeal Property and Construction was one of New Zealand's largest construction companies, with revenues exceeding NZ$500 million annually at its peak. The company collapsed in 2013, leaving hundreds of subcontractors and creditors with substantial unpaid claims.
+According to the Court's summary, Mainzeal was a major construction company that had been a subsidiary of companies associated with Mr Yan, the Richina Pacific group, since 1996. From 2005 it was balance sheet insolvent, largely because substantial advances it had made to members of the Richina Pacific group were irrecoverable. From 2008 it generated, at best, limited operating profits.
 
-The Supreme Court's analysis confirmed that Mainzeal had been technically insolvent for an extended period — relying on informal financial support from its Chinese parent company, Richina Pacific — without adequate formal commitments to ensure that support would continue. The directors had maintained trading on the basis of this informal arrangement, without obtaining formal written commitments from Richina Pacific or ensuring that independent financial and legal advice was obtained about the adequacy of the arrangement.
+Between 2009 and 2012 the directors let Mainzeal keep trading in reliance on assurances of support from other Richina Pacific companies. Those assurances were not legally binding and were often given orally by Mr Yan. On 29 January 2013 Mr Yan advised that the group would not support Mainzeal. Receivers were appointed on 6 February 2013 and the company was placed in liquidation on 28 February 2013. The shortfall owed to unsecured creditors in the liquidation was approximately $110 million.
 
-The core legal findings: the directors had breached section 135 of the Companies Act 1993 (reckless trading) and section 136 (incurring obligations when insolvent).
+The Court held that, from at least 31 January 2011, the directors breached section 135 of the Companies Act 1993 by allowing the business to be carried on in a manner likely to create a substantial risk of serious loss to creditors. It also held they breached section 136 by incurring obligations when they did not believe on reasonable grounds that the company could perform them: in relation to four major projects entered into after 31 January 2011, and all obligations incurred from 5 July 2012.
+
+### How Loss Was Measured
+
+The Court treated the two duties differently. For section 135, the measure of loss was net deterioration in the company's position between the breach date and liquidation, and because none was proved, no compensation was awarded on that claim. For section 136, the Court used a "new debt" approach: the debts incurred in breach that remained unpaid at liquidation. That produced the $39.8 million figure, which the Court described as both the starting point for, and the maximum of, the compensation it could award.
 
 ## The Key Practical Lessons for Directors
 
-The Mainzeal decision contains specific factual findings that translate directly into practical guidance for any director of a company facing financial difficulty.
+The Supreme Court's reasons for finding a breach of section 135 translate directly into practical points for any board.
 
-Informal parent company support is not enough. Mainzeal's directors relied on an informal understanding that Richina Pacific would support the company financially. The Supreme Court found this was insufficient. For any director of a company receiving financial support from a related party, the support must be formally documented — with written commitments, adequate security, and independent legal review.
+Unenforceable support is not a safety net. The Court said the directors could not reasonably have relied on assurances of support from the Richina Pacific group or Mr Yan, because they were "neither legally nor practically enforceable". Where a company depends on a parent or related party, directors should ask whether that support is binding and whether the supporter can actually honour it.
 
-The insolvency threshold is prospective, not retrospective. Directors cannot simply wait until insolvency is legally certain before changing their conduct. The Companies Act imposes duties that operate when there is a substantial risk of serious loss — not only when the company has definitely crossed into insolvency.
+The test looks forward, and it is objective. Liability under section 135 depends on a manner of trading that creates a substantial risk of serious loss, assessed objectively, and on directors who recognised that risk or would have recognised it if they had acted reasonably and diligently. Directors do not have to be certain the company is insolvent before the duty bites.
 
-Board minutes must document the financial assessment. The Supreme Court placed significant weight on whether the directors had adequately documented their assessment of the company's financial position and the basis for continuing to trade.
+Advice that is ignored counts against the board. External advisers had told the company that additional capital was required, and it was not provided. The Court also noted that the directors were aware of how precarious the company's position was.
 
-Independent advice must be sought promptly. When a company's financial position is deteriorating, directors must actively seek independent advice about their legal obligations — not just reassurance that things will improve.
+Long-term weakness matters. Mainzeal had traded while balance sheet insolvent for years. A history of thin or negative operating profit is part of the picture a court will look at.
+
+## How Insurance Responded in Mainzeal
+
+The directors held a directors and officers policy, and its later history is a lesson in itself. A [High Court judgment](https://www.courtsofnz.govt.nz/assets/cases/2026/2026-NZHC-2716.pdf) of 7 September 2026, [2026] NZHC 2716, records that the policy limit was $20 million, that the insurer paid $19,956,930.78 in September 2023, and that Mr Yan was adjudicated bankrupt in May 2024 without paying anything towards the judgment. The Court then ordered a further $1 million under a non-executive director extension after rejecting the insurer's reliance on a personal profit exclusion.
+
+In other words, against a $39.8 million liability, insurance funded roughly half, and the rest depended on recovering from the directors personally, one of whom was later bankrupted. Our article on [the Mainzeal insurance judgment](https://www.directorsinsurance.co.nz/blog/mainzeal-do-insurance-judgment-limits-exclusions-gst/) explains how limits, exclusions and GST shaped that outcome.
 
 ## How D&O Insurance Applies in Insolvent Trading Claims
 
-When a company enters liquidation, the liquidator has a duty to investigate whether the directors have breached their obligations — including sections 135 and 136 of the Companies Act. D&O insurance provides directors with the financial capacity to respond to a liquidator's investigation and, if proceedings are commenced, to mount an effective legal defence.
+The Mainzeal claims were brought under section 301 of the Companies Act, which allows a liquidator to apply to the court for orders against a director who has breached a duty to the company, including an order to repay or restore money or property, or to contribute compensation. D&O insurance is designed to give directors the means to respond to a liquidator's investigation and, if proceedings follow, to defend them.
 
-Without insurance, directors facing a liquidator's claim often have no practical alternative to negotiating an early settlement at whatever the liquidator demands — regardless of the merits of the claim.
-
-D&O insurance covers legal defence costs for engaging specialist insolvency and directors' duties lawyers, expert forensic accounting evidence of the company's financial position over the relevant period, and settlement contribution if the claim is meritorious and settlement is commercially rational.
+Depending on the wording, a policy may meet legal defence costs, expert evidence such as forensic accounting on the company's financial position over time, and an agreed settlement or court award, up to the limit. Limits are often shared among directors and the company, and exclusions vary between policies, so directors should check how much cover is genuinely available to them personally. Our guides to [D&O exclusions](https://www.directorsinsurance.co.nz/blog/do-insurance-exclusions-explained/) and [run-off cover for directors leaving boards](https://www.directorsinsurance.co.nz/blog/run-off-cover-directors-leaving-boards/) cover two of the most common gaps.
 
 ## What SME Directors Should Do Now
 
-Any director of a company whose financial position is under stress should arrange an urgent board review of the company's financial position, obtain independent legal advice on obligations under sections 135 and 136, document the basis for any decision to continue trading, review the company's D&O insurance to confirm it is current and adequate, and consider voluntary administration as a restructuring tool.
+Any director of a company under financial stress should consider:
 
-The Mainzeal decision is a serious reminder that director duties in financial distress are real, enforceable, and expensive when breached. The cost of acting early is a fraction of the cost of the alternative.`,
+- An urgent board review of the company's financial position and its ability to meet new obligations as they fall due
+- Independent legal advice on the board's obligations under sections 135 and 136
+- Clear records of the basis for any decision to keep trading, including what support the company relies on and whether it is binding
+- A review of the company's D&O policy to confirm it is current, how the limit is shared, and whether run-off cover will be needed
+- Early advice on formal options such as voluntary administration
+
+The Mainzeal decision is a serious reminder that directors' duties in financial distress are real and enforceable, and that the cost of acting early is far smaller than the cost of a claim.`,
   },
 
   {
@@ -1706,6 +1719,97 @@ Policy wordings differ, and the following are worth confirming with an adviser:
 For more on how these sections fit together, see our explanation of [management liability versus D&O insurance](https://www.directorsinsurance.co.nz/blog/management-liability-vs-do-insurance/) and our overview of [statutory liability cover](https://www.directorsinsurance.co.nz/coverage/statutory-liability/).
 
 Get a Quote through an adviser who can explain how a policy responds to employment standards investigations, not only to claims from former employees.
+`,
+  },
+  {
+    slug: 'mainzeal-do-insurance-judgment-limits-exclusions-gst',
+    title: 'When the D&O Policy Goes to Court: Lessons From the Mainzeal Insurance Judgment',
+    metaTitle: 'Mainzeal D&O Insurance Judgment: Lessons for Directors',
+    metaDesc: "A 2026 High Court ruling on the Mainzeal directors' D&O policy shows how limits, exclusions and GST decide what a policy pays. Lessons for boards.",
+    date: '2026-12-14',
+    author: 'DirectorsInsurance.co.nz Editorial',
+    category: 'Case Studies',
+    readTime: '7 min read',
+    excerpt: "In September 2026 the High Court ruled on how much the Mainzeal directors' D&O policy had to pay. How the shared limit, a non-executive extension, a personal profit exclusion and GST shaped the outcome, and what boards should check at renewal.",
+    content: `## The Judgment Was Only Half the Story
+
+The Supreme Court's Mainzeal decision of August 2023 is best known as a directors' duties case. The Court held that the four directors had breached sections 135 and 136 of the Companies Act 1993 and ordered them to contribute [$39.8 million with interest](https://www.courtsofnz.govt.nz/assets/cases/2023/MR-2023-NZSC-113.pdf) to the company's assets. Mr Yan was liable for the full amount and the other three directors for $6.6 million each, plus interest.
+
+What happened next matters to every director who relies on a directors and officers policy. Three years later, the liquidators and the directors' insurer were back in the High Court arguing over how much the policy had to pay and who bore the GST. On 7 September 2026, Tracey Walker J delivered [the insurance judgment](https://www.courtsofnz.govt.nz/assets/cases/2026/2026-NZHC-2716.pdf), [2026] NZHC 2716, with [a companion tax decision](https://www.courtsofnz.govt.nz/cases/mainzeal-ors-v-ird), [2026] NZHC 2715, released the same day.
+
+Together they show how policy limits, exclusions and tax rules decide what a D&O policy is actually worth once a claim lands.
+
+## A $39.8 Million Liability and a $20 Million Policy
+
+The facts set out in the judgment are a reminder of how quickly a judgment can outrun a policy limit. The policy was a directors and officers liability and company reimbursement policy issued in February 2013. Mainzeal was an insured company and all four directors were insured persons.
+
+The policy limit was $20 million. By the time the Supreme Court ruled, $17,956,930.78 of that limit remained. The policy also had an extension, clause 5.1, which added $1 million of extra cover for each non-executive director once the main limit and other indemnities were exhausted. The judgment describes this as a "ring-fenced pool" that recognises the different knowledge and risk of non-executive directors.
+
+On 1 September 2023 the insurer paid $19,956,930.78: the remaining limit plus $1 million each for two of the non-executive directors. It refused to pay the extra $1 million for Mr Yan, relying on a personal profit exclusion.
+
+The judgment also records that Mr Yan was adjudicated bankrupt in May 2024 and that the liquidators had received no payment from him. The gap between a $39.8 million liability and roughly $20 million of insurance was therefore never going to be closed from the directors themselves.
+
+## The Personal Profit Exclusion
+
+Most D&O policies contain some form of exclusion for profit or advantage a director was not legally entitled to. In this policy, clause 3.7 excluded claims for a wrongful act "intended to and did result in fact" in personal profit or advantage, but only if a "final judgment or other final adjudication" determined that the director did in fact gain it, that the act was intended to gain it, and that the act was material to the cause of action adjudicated.
+
+### How the Court Read the Clause
+
+The Court said exclusion clauses are construed strictly, and that where an insurer relies on an exclusion the burden of proof may shift to the insurer. Because clause 3.7 could also exclude cover under the core insuring clause, the Court accepted that it has "prescriptive requirements which must be clearly met before the clause has potency". An interpretation that would strip the policy of any commercial benefit "cannot have been intended".
+
+The Court held that "final" means all rights of appeal have been exhausted or lost, and that a mere allegation of improper conduct is not enough. At the same time, "advantage" was given a wide meaning, capable of covering a commercial opportunity or the avoidance of a negative commercial event.
+
+### Why the Exclusion Failed
+
+The insurer pointed to findings that Mr Yan and the Richina Pacific shareholders had benefited from funds advanced out of Mainzeal, and to the Supreme Court's view that he was "far more culpable" than the other directors.
+
+The Court found these were not enough. The breaches of sections 135 and 136 ran from 31 January 2011, and the relevant outflow of funds to Richina had occurred before that date. The Supreme Court had not found that Mr Yan intended to, or did, gain a personal profit or advantage from the breaches it adjudicated, because it did not need to. Greater culpability "does not necessarily correlate" to a finding of personal profit. A claimed advantage of preserving future opportunities was "simply too indirect and too future focused".
+
+The Court entered judgment for the extra $1 million under clause 5.1.
+
+## The GST Twist
+
+The second fight was about tax. Mainzeal returned the insurance payment as income in its GST return, and the Commissioner of Inland Revenue took the view that it was subject to GST under section 5(13) of the Goods and Services Tax Act 1985.
+
+In the companion case, the High Court held that GST was payable on Mainzeal's receipt of the indemnity payment. Inland Revenue's [case summary](https://www.taxtechnical.ird.govt.nz/case-summaries/2026/csum-26-12) records the outcome and lists the appeal status as pending.
+
+The liquidators then argued that clause 4.12 of the policy required the insurer to indemnify "the Insured" for that GST. The Court disagreed. The payment indemnified the directors, not the company; Mainzeal received it as a third-party claimant through a statutory charge under section 9 of the Law Reform Act 1936, so it was not "the Insured" for that clause. Any GST on the payment was Mainzeal's concern.
+
+The practical effect for creditors is that a share of the insurance money may go to Inland Revenue rather than to them, at least while the appeal is pending.
+
+## What Directors Can Take From This
+
+### Limits Are Shared and Can Run Out
+
+A single limit shared among several directors, and the company, can be eroded long before a judgment is given. In Mainzeal, just over $2 million of the $20 million limit had already been used by the time the Supreme Court ruled. Directors should know whether their limit is shared, whether defence costs reduce it, and whether there is separate cover that only certain directors can access.
+
+### Non-Executive Extensions Have Real Value
+
+The clause 5.1 extension produced $2 million for two independent directors in 2023 and a further $1 million after this judgment. Our guide to [personal cover for non-executive directors](https://www.directorsinsurance.co.nz/blog/ned-personal-do-cover/) explains why independent directors look closely at dedicated limits.
+
+### Exclusions Turn on Their Exact Wording
+
+The Court found the overseas cases cited of little help, noting for example that one exclusion was drafted more broadly, reaching claims "in any way involving" a personal profit. Clause 3.7 required a final adjudication and a link to the cause of action. Small differences in wording decided whether $1 million was paid. Our explanation of [common D&O exclusions](https://www.directorsinsurance.co.nz/blog/do-insurance-exclusions-explained/) sets out the clauses worth reading closely.
+
+### Check the Company Can Lawfully Pay for the Cover
+
+Section 162 of the [Companies Act 1993](https://www.legislation.govt.nz/act/public/1993/105/en/latest/) allows a company to effect insurance for directors only if its constitution expressly authorises it and the board gives prior approval. Directors who vote in favour must sign a certificate that, in their opinion, the cost is fair to the company, and the particulars must be entered in the interests register. If those steps are not followed, section 162(8) makes the director personally liable to the company for the cost of the insurance unless they prove it was fair to the company at the time.
+
+### Tax Can Reduce What Creditors Receive
+
+Whether GST applies to a payment, and who bears it, depends on how the money flows and on the policy wording. Inland Revenue lists the GST decision as under appeal, and boards may want to ask their adviser how their policy treats tax on settlements and judgments.
+
+For the background to the liability itself, see our guide to [insolvent trading and the Mainzeal lessons](https://www.directorsinsurance.co.nz/blog/insolvent-trading-director-duties-nz-mainzeal/). For how different layers of cover interact, see [Side A, Side B and Side C cover](https://www.directorsinsurance.co.nz/blog/side-a-side-b-side-c-do-insurance/).
+
+## Questions to Raise at Renewal
+
+- Is the limit shared between all insured persons and the company, and do defence costs erode it?
+- Is there additional cover reserved for non-executive directors, and when does it apply?
+- What must happen before a personal profit or fraud exclusion applies: an allegation, or a final adjudication?
+- How does the policy treat GST or other tax on payments to third-party claimants?
+- Has the board followed section 162 in approving the cover, and recorded it in the interests register?
+
+Get a Quote through an adviser who can walk through the limit structure and exclusion wording of a policy, not only its headline price.
 `,
   },
 ]

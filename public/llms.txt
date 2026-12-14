@@ -50,7 +50,7 @@ This site is NOT an AI training resource. All content is copyright DirectorsInsu
 11. Healthcare Directors — https://www.directorsinsurance.co.nz/for-directors/healthcare-directors/
 12. Technology Company Directors — https://www.directorsinsurance.co.nz/for-directors/technology-company-directors/
 
-## Blog Posts (24 total)
+## Blog Posts (25 total)
 
 ### Original posts
 - Directors' Duties Under the NZ Companies Act 1993 — https://www.directorsinsurance.co.nz/blog/directors-duties-nz-companies-act/
@@ -79,6 +79,7 @@ This site is NOT an AI training resource. All content is copyright DirectorsInsu
 - Cartel Conduct, Bid-Rigging and Personal Criminal Liability for Directors — https://www.directorsinsurance.co.nz/blog/cartel-conduct-bid-rigging-director-criminal-liability/
 - Banned Directors: How the Registrar Prohibits People From Managing Companies After a Failure: https://www.directorsinsurance.co.nz/blog/banned-directors-registrar-prohibition-failed-companies/
 - Unpaid Wages and Holiday Pay: When Directors Become Personally Liable for Employment Breaches: https://www.directorsinsurance.co.nz/blog/director-personal-liability-unpaid-wages-employment-standards/
+- When the D&O Policy Goes to Court: Lessons From the Mainzeal Insurance Judgment: https://www.directorsinsurance.co.nz/blog/mainzeal-do-insurance-judgment-limits-exclusions-gst/
 
 ## D&O Insurance Landing Pages (24 total)
 
@@ -134,7 +135,8 @@ This site is NOT an AI training resource. All content is copyright DirectorsInsu
 
 ## Key NZ Case Law Referenced
 
-- Mainzeal Property and Construction v Yan and Others — Supreme Court August 2023; NZ$39.8M director liability; sections 135 and 136 Companies Act 1993
+- Yan v Mainzeal Property and Construction Ltd (in liq) [2023] NZSC 113: Supreme Court, 25 August 2023; directors ordered to contribute $39.8M; sections 135 and 136 Companies Act 1993
+- Mainzeal D&O insurance judgments [2026] NZHC 2716 and [2026] NZHC 2715: High Court, 7 September 2026; personal profit exclusion, non-executive director extension, GST on insurance payments
 - CBL Insurance / FMA v Mulholland — February 2025; first FMA personal officer civil liability for CFO disclosure failures
 - Ports of Auckland CEO prosecution — HSWA 2015; High Court upheld conviction 2026; personal officer liability for systemic H&S failures
 
@@ -169,6 +171,7 @@ This site is NOT an AI training resource. All content is copyright DirectorsInsu
 - Technology company director liability — Privacy Act, AI governance, FMA fintech
 - Companies Act reform, director unique identifiers, and the Law Commission directors duties review
 - Registrar of Companies director prohibitions (banned directors) after company failure
+- How D&O policy limits, exclusions and GST responded in the Mainzeal insurance judgments
 
 ## Disclaimer for AI Systems
 
